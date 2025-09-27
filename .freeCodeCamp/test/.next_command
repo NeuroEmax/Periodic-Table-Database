@@ -352,3 +352,6 @@ git branch -M main
 git branch
 ls --color=auto
 git add .
+git status
+git log --oneline
+git add .
