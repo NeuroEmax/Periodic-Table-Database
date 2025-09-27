@@ -359,3 +359,7 @@ git commit -m "feat: add uncommited changes"
 git status
 git log --oneline
 git add .
+git status
+git commit -a
+git status
+git commit -a
