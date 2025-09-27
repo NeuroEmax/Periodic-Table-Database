@@ -363,3 +363,10 @@ git status
 git commit -a
 git status
 git commit -a
+git status
+pg_dump -cC --inserts -U freecodecamp periodic_table > periodic_table.sql
+git status
+git add element.sh
+git commit -m "feat: added an else statement for element not found"
+git status
+git add .
